@@ -2,7 +2,7 @@
 
 Identify the language of a text from PHP 8.3 or newer. A clear document returns one language code. A close split returns each language with its share.
 
-Composer package: `rumenx/php-langid`. The Rust crate with the same profiles and thresholds is [rumenx-langid](https://github.com/RumenDamyanov/rust-langid).
+Composer package: `rumenx/php-langid`. The Rust crate and the Go module with the same profiles and thresholds are [rumenx-langid](https://github.com/RumenDamyanov/rust-langid) and [go-langid](https://github.com/RumenDamyanov/go-langid).
 
 ## Guides
 

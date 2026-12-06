@@ -1,6 +1,6 @@
 # Examples
 
-These snippets use the same thresholds as the Rust crate. A decisive call returns one language. A close split returns every language that stayed above the noise floor.
+These snippets use the same thresholds as [rumenx-langid](https://github.com/RumenDamyanov/rust-langid) and [go-langid](https://github.com/RumenDamyanov/go-langid). A decisive call returns one language. A close split returns every language that stayed above the noise floor.
 
 ## Read the result three ways
 
